@@ -5,6 +5,7 @@ import qs.Common
 import qs.Widgets
 import qs.Services
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 // AirPods widget for DankMaterialShell.
 //
@@ -339,7 +340,7 @@ PluginComponent {
             width: parent.width * 0.72
             height: width
 
-            DankIcon {
+            DIcon {
                 visible: ring.charging && ring.available
                 anchors.centerIn: parent
                 name: "bolt"
@@ -380,7 +381,7 @@ PluginComponent {
             anchors.rightMargin: Theme.spacingM
             spacing: Theme.spacingM
 
-            DankIcon {
+            DIcon {
                 anchors.verticalCenter: parent.verticalCenter
                 name: rowItem.icon
                 filled: rowItem.checked && rowItem.enabled
@@ -412,7 +413,7 @@ PluginComponent {
             }
         }
 
-        DankToggle {
+        DToggle {
             id: toggle
             anchors.right: parent.right
             anchors.verticalCenter: parent.verticalCenter
@@ -452,7 +453,7 @@ PluginComponent {
                     color: Theme.primary
                     anchors.verticalCenter: parent.verticalCenter
 
-                    DankIcon {
+                    DIcon {
                         anchors.centerIn: parent
                         name: "earbuds"
                         filled: true
@@ -616,7 +617,7 @@ PluginComponent {
                                 anchors.centerIn: parent
                                 spacing: 3
 
-                                DankIcon {
+                                DIcon {
                                     anchors.horizontalCenter: parent.horizontalCenter
                                     name: modelData.icon
                                     filled: parent.parent.selected
@@ -711,7 +712,7 @@ PluginComponent {
                 anchors.centerIn: parent
                 spacing: Theme.spacingXS
 
-                DankIcon {
+                DIcon {
                     anchors.verticalCenter: parent.verticalCenter
                     name: "earbuds"
                     filled: root.connected
@@ -744,7 +745,7 @@ PluginComponent {
                 anchors.centerIn: parent
                 spacing: 1
 
-                DankIcon {
+                DIcon {
                     anchors.horizontalCenter: parent.horizontalCenter
                     name: "earbuds"
                     filled: root.connected
